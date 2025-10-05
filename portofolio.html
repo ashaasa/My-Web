@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shahiba Zahra | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="logo">Shahiba<span>Zahra</span></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="portofolio.html" class="active">Portofolio</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ===== PORTFOLIO SECTION ===== -->
+  <section class="portfolio-section">
+    <h1>My Portfolio</h1>
+
+    <div class="portfolio-toggle">
+      <button id="certBtn" class="active">Certificates</button>
+      <button id="socialBtn">Social & Extracurricular</button>
+    </div>
+
+    <!-- Certificates -->
+    <div id="certificates" class="portfolio-content active">
+      <div class="card fade-in">
+        <img src="https://i.imgur.com/afdiLmX.png" alt="Certificate 1" onclick="openModal(this)">
+        <h3>National Writing Competition – Short Story Category</h3>
+        <p>First Runner-up in the 2025 National Writing Competition in the Short Story category, organized by Bestari Literasi.</p>
+      </div>
+      <div class="card fade-in">
+        <img src="https://i.imgur.com/cC8WHBs.png" alt="Certificate 2" onclick="openModal(this)">
+        <h3>UI/UX Design Competition</h3>
+        <p>Joined the UI/UX Design Competition – Teach for Good, Interfaces for Social Impact.</p>
+      </div>
+      <div class="card fade-in">
+        <img src="https://i.imgur.com/4hwYjS8.jpeg" alt="Certificate 3" onclick="openModal(this)">
+        <h3>Cisco Networking Academy – IT Essentials</h3>
+        <p>This program covers the basics of assembling, maintaining, and repairing computers, networks, and operating systems.</p>
+      </div>
+      <div class="card fade-in">
+        <img src="https://i.imgur.com/GB1d3GC.jpeg" alt="Certificate 3" onclick="openModal(this)">
+        <h3>Hour of Code – Code.org x Minecraft</h3>
+        <p>Participants learn basic computer science concepts and programming logic through interactive activities in the Minecraft world.</p>
+      </div>
+      <div class="card fade-in">
+        <img src="https://i.imgur.com/bbOyFfz.jpeg" alt="Certificate 3" onclick="openModal(this)">
+        <h3>Samsung Innovation Campus – AI in Everyday Life (Batch 6)</h3>
+        <p>Samsung Innovation Campus, hosted by Hacktiv8 Indonesia. This program focuses on the application of Artificial Intelligence (AI) in everyday life.</p>
+      </div>
+    </div>
+
+    <!-- Social -->
+    <div id="social" class="portfolio-content">
+      <div class="card fade-in">
+        <img src="https://i.imgur.com/cHeqsjH.jpeg" alt="Karawitan" onclick="openModal(this)">
+        <h3>Karawitan Performance for the 54th Anniversary of SMKN 7 Semarang</h3>
+        <p>The Karawitan extracurricular featured traditional Javanese music to enliven the 54th Anniversary of 
+            SMKN 7 Semarang, adding to the festive atmosphere with a distinctive cultural nuance.</p>
+      </div>
+      <div class="card fade-in">
+        <img src="https://i.imgur.com/Kv0cg7S.jpeg" alt="Organization" onclick="openModal(this)">
+        <h3>Integrated Community Service Camp - Karawitan Extracurricular Community Service</h3>
+        <p>During the Integrated Community Service Camp activity, we from the Karawitan extracurricular helped 4th grade students 
+        of SDN 1 Candisari to learn about various traditional Javanese musical instruments, such as demung, saron, bonang, kendang, gong, kempul, and kenong.</p>
+      </div>
+      <div class="card fade-in">
+        <img src="https://i.imgur.com/oxx0eJ3.jpeg" alt="Class Leader" onclick="openModal(this)">
+        <h3>Farewell to the Committee of the August 17, 2025 event</h3>
+        <p>The committee's farewell event on August 17, 2025, was the closing event for the series of competitions and a gathering event after the success 
+        of the event.</p>
+      </div>
+       <div class="card fade-in">
+        <img src="https://i.imgur.com/hfYsxeL.jpeg" alt="Class Leader" onclick="openModal(this)">
+        <h3>Samsung Innovation Campus Teamwork</h3>
+        <p>This activity demonstrates teamwork in completing the Samsung Innovation Campus (SIC) project by discussing and completing assignments creatively 
+            and efficiently.</p>
+      </div>
+       <div class="card fade-in">
+        <img src="https://i.imgur.com/B92zOGD.jpeg" alt="Class Leader" onclick="openModal(this)">
+        <h3>Prize Award Ceremony for the Al-Fattah Mosque Ramadan Islamic Boarding School Coloring Competition</h3>
+        <p>Prizes were awarded to the second-grade elementary school coloring contest, part of the Al-Fattah Mosque Ramadhan Islamic Boarding School. This event 
+            served as a token of appreciation for the participants' enthusiasm and creativity.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== IMAGE MODAL ===== -->
+  <div id="imgModal" class="modal" onclick="closeModal()">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="modalImg" />
+  </div>
+
+  <footer>
+    <p>© 2025 Shahiba Zahra Bilhaq | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
